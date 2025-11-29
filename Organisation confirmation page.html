@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Token Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .header {
+            background: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .container {
+            max-width: 400px;
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .header a {
+            color: white;
+            text-decoration: none;
+        }
+        .info {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        .btn {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 5px;
+            text-align: end;
+            justify-content: right;
+            justify-items: right;
+            ju
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        NEXTIN
+
+    </div>
+    <div class="container">
+        <h2>Token Details</h2>
+        <div class="info"><strong>Hospital Name:</strong> XYZ Hospital</div>
+        <div class="info"><strong>Token Issued:</strong> 12345</div>
+        <div class="info"><strong>Date:</strong> <span id="currentDate"></span></div>
+        <button class="btn" onclick="window.print()">Done</button>
+    </div>
+    <script>
+        document.getElementById("currentDate").textContent = new Date().toLocaleDateString();
+    </script>
+</body>
+</html>
